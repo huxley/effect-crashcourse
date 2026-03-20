@@ -13,7 +13,7 @@
   "license": "AGPL-3.0-or-later",
   "dependencies": {
     "@effect/schema": "0.73.4",
-    "effect": "3.8.3",
+    "effect": "3.21.0",
     "typescript": "5.6.2"
   },
   "devDependencies": {
